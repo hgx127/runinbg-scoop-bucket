@@ -1,0 +1,31 @@
+{
+    "version": "0.1.2",
+    "description": "Windows detached job manager",
+    "homepage": "https://github.com/hgx127/runinbg",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hgx127/runinbg/releases/download/v0.1.2/runinbg_0.1.2_windows_amd64.zip",
+            "hash": "E209B01051E9E5C4D2CD6703B295C1B228F702DC8B1477865CEBB8A6A08AD39C"
+        },
+        "arm64": {
+            "url": "https://github.com/hgx127/runinbg/releases/download/v0.1.2/runinbg_0.1.2_windows_arm64.zip",
+            "hash": "1E16F85394879947483D10A6F0DAE9AC2FAA194E1DCBE1592B8C0697DAC82B90"
+        }
+    },
+    "bin": "runinbg.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hgx127/runinbg/releases/download/v$version/runinbg_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/hgx127/runinbg/releases/download/v$version/runinbg_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums_$version.txt"
+        }
+    }
+}
